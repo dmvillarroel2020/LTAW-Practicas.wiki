@@ -6,22 +6,22 @@ Welcome to the LTAW-Practicas wiki!
 
 
 **WIKI P1**
-Funcionalidad
+### Funcionalidad
 * Realización de la tienda básica con node.js llamado tienda.js.
 * HTML necesarios, de index, productos, error, etc.
 * Funciones básicas conseguidas.
 
-Mejoras:
+### Mejoras:
 * Intento de funcionamiento de Inicio de sesión fallido. 
 * Estilo inicial con micss.css.
 
 **WIKI P2**
-Funcionalidad
+### Funcionalidad
 * Datos de contacto en Contacto realizados
 * JSON para acceso de inicio de sesión y stock.
 * Login, carrito, pedidos, con sus HTML correspondientes, cookies y acceso a JSON.
 * 
-Mejoras:
+### Mejoras:
 * Estilo mejorado, varios css para varios HTML de la práctica.
 * Nombre de inicio de sesion aparece al iniciar sesión.
 * Cierre de sesión.
