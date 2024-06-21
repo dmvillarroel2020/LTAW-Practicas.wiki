@@ -29,5 +29,11 @@ Welcome to the LTAW-Practicas wiki!
 * HTML adicionales, post compra, revisión de productos, gestión de pago.
 
 ## **WIKI P3**
+### Funcionalidad
+* Intercambio de mensaje entre clientes conseguido.
+### Mejoras:
+* Aparece el Escribiendo...
+* Nicknames.
+* Comandos.
 
 ## **WIKI P4**
