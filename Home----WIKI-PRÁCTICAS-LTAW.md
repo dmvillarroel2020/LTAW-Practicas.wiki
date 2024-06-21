@@ -25,6 +25,8 @@ Welcome to the LTAW-Practicas wiki!
 * Estilo mejorado, varios css para varios HTML de la práctica.
 * Nombre de inicio de sesion aparece al iniciar sesión.
 * Cierre de sesión.
+* Información adicional sobre productos.
+* HTML adicionales, post compra, revisión de productos, gestión de pago.
 
 ## **WIKI P3**
 
