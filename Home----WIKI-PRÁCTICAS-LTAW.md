@@ -35,5 +35,9 @@ Welcome to the LTAW-Practicas wiki!
 * Aparece el Escribiendo...
 * Nicknames.
 * Comandos.
+* Estilo.
 
 ## **WIKI P4**
+### Funcionalidad
+
+### Mejoras:
