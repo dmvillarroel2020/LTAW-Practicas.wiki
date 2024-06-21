@@ -1,5 +1,31 @@
 Welcome to the LTAW-Practicas wiki!
 
-Prueba de edición
+**WIKI P0**
+* Realización de los ficheros para el conocimiento de markdown.
+* Realización de los ficheros para el conocimiento de txt.
 
-**P0**
+
+**WIKI P1**
+Funcionalidad
+* Realización de la tienda básica con node.js llamado tienda.js.
+* HTML necesarios, de index, productos, error, etc.
+* Funciones básicas conseguidas.
+
+Mejoras:
+* Intento de funcionamiento de Inicio de sesión fallido. 
+* Estilo inicial con micss.css.
+
+**WIKI P2**
+Funcionalidad
+* Datos de contacto en Contacto realizados
+* JSON para acceso de inicio de sesión y stock.
+* Login, carrito, pedidos, con sus HTML correspondientes, cookies y acceso a JSON.
+* 
+Mejoras:
+* Estilo mejorado, varios css para varios HTML de la práctica.
+* Nombre de inicio de sesion aparece al iniciar sesión.
+* Cierre de sesión.
+
+**WIKI P3**
+
+**WIKI P4**
