@@ -20,7 +20,7 @@ Welcome to the LTAW-Practicas wiki!
 * Datos de contacto en Contacto realizados
 * JSON para acceso de inicio de sesión y stock.
 * Login, carrito, pedidos, con sus HTML correspondientes, cookies y acceso a JSON.
-* 
+
 ### Mejoras:
 * Estilo mejorado, varios css para varios HTML de la práctica.
 * Nombre de inicio de sesion aparece al iniciar sesión.
