@@ -9,7 +9,7 @@
 
 Índice
 
-    [Especificaciones](https://github.com/dmvillarroel2020/LTAW-Practicas/wiki/WIKI-P1/_edit#especificaciones)
+    [Especificaciones](https://github.com/dmvillarroel2020/LTAW-Practicas/wiki/WIKI-P1/#especificaciones)
     [Manual de usuario](https://github.com/dmvillarroel2020/LTAW-Practicas/wiki/WIKI-P1/_edit#manual-de-usuario)
     [Documentación técnica](https://github.com/dmvillarroel2020/LTAW-Practicas/wiki/WIKI-P1/_edit#documentaci%C3%B3n-t%C3%A9cnica)
         [Servidor web](https://github.com/dmvillarroel2020/LTAW-Practicas/wiki/WIKI-P1/_edit#servidor-web)
