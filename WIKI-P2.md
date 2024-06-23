@@ -11,7 +11,7 @@
 * HTML adicionales, post compra, revisión de productos, gestión de pago.
 
 
-# Proyecto Tienda Online
+# Práctica 2: Tienda Online
 
 ## Índice
 - [Especificaciones](#especificaciones)
