@@ -9,7 +9,7 @@
 
 Perfecto, te proporcionaré un archivo markdown específico para tu proyecto de tienda online que se ejecuta en el puerto 7070 utilizando Node.js. Este archivo incluirá especificaciones detalladas, un manual de usuario y documentación técnica.
 
-### Práctica: Tienda Online con Node.js
+### Práctica 1: Tienda Online con Node.js
 
 ## Índice
 
@@ -194,7 +194,7 @@ El front-end de la tienda consiste en páginas HTML estáticas y archivos CSS. A
 </html>
 ```
 
-**prod1.html**
+**prod.html genérico**
 
 ```html
 <!DOCTYPE html>
@@ -231,15 +231,4 @@ El front-end de la tienda consiste en páginas HTML estáticas y archivos CSS. A
 </html>
 ```
 
-**prod2.html**
-
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="micss.css">
-    <title>FUT
 
