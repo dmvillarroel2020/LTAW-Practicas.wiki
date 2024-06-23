@@ -7,20 +7,20 @@
 * Intento de funcionamiento de Inicio de sesión fallido. 
 * Estilo inicial con micss.css.
 
-**# Índice**
+# Índice
 
-
-
-### Especificaciones**
+### Especificaciones
 
 Crear una aplicación web que funcione como una tienda online. Deberás implementar tanto el servidor web (back-end) como la presentación al usuario (front-end). La documentación técnica y el manual de usuario se presentarán en formato markdown. La documentación debe permitir que otro ingeniero entienda la parte técnica del proyecto para poder modificarlo, así como su puesta en marcha y la realización de pruebas.
 Especificaciones del Servidor web
 
 El servidor web se debe implementar utilizando Node.js. Se deben utilizar explícitamente los módulos http y fs, además de otros módulos que sean de interés (pero ninguno de alto nivel como Express). El servidor debe estar en la carpeta P1 con el nombre tienda.js. Las imágenes, CSS, JavaScript y otros ficheros se pueden organizar como se desee. El servidor debe escuchar en el puerto 7070. Debe ser capaz de servir correctamente archivos HTML, CSS, JavaScript e imágenes. En caso de solicitarse algún recurso no disponible, debe generar una página HTML de error.
-Especificaciones del Front-end
+
+## Especificaciones del Front-end
 
 La tienda debe estar compuesta por páginas estáticas en HTML y CSS (y JavaScript como mejora). Debe haber al menos una página principal donde se muestren al menos tres productos diferentes, cada uno con su imagen y un enlace a una página propia. Desde la página de cada artículo se debe poder volver a la principal.
-Manual de usuario
+
+## Manual de usuario
 
 Para ejecutar la aplicación se necesita tener instalado Node.js. Puedes descargar Node.js desde [nodejs.org](https://nodejs.org/).
 Pasos para ejecutar la aplicación
@@ -48,8 +48,10 @@ text
     http://localhost:7070/
 
 Con estos pasos deberías poder ver y utilizar la tienda online.
-Documentación técnica
-Servidor web
+
+## Documentación técnica
+
+#### Servidor web
 
 El servidor web se implementa utilizando los módulos http y fs de Node.js. Aquí se incluye el archivo tienda.js.
 
@@ -141,7 +143,7 @@ server.listen(PUERTO, () => {
     console.log(`Servidor en ejecución en el puerto ${PUERTO}`);
 });
 
-Front-end
+#### Front-end
 
 El front-end de la tienda consiste en páginas HTML estáticas y archivos CSS. Aquí se incluyen los archivos index.html, prod1.html, prod2.html, prod3.html, carrito.html, y micss.css.
 
@@ -213,15 +215,3 @@ html
 </body>
 </html>
 
-prod2.html
-
-html
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="micss.css">
-    <title>FUT
