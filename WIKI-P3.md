@@ -6,7 +6,7 @@
 * Comandos.
 * Estilo.
 
-# Proyecto Chat Web
+# P3: Chat Web
 
 ## Índice
 - [Especificaciones](#especificaciones)
