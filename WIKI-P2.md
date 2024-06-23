@@ -10,7 +10,7 @@
 * Información adicional sobre productos.
 * HTML adicionales, post compra, revisión de productos, gestión de pago.
 
-```markdown
+
 # Proyecto Tienda Online
 
 ## Índice
