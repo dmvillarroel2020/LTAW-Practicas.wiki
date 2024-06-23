@@ -11,7 +11,7 @@
 
 
 
-**## Especificaciones**
+### Especificaciones**
 
 Crear una aplicación web que funcione como una tienda online. Deberás implementar tanto el servidor web (back-end) como la presentación al usuario (front-end). La documentación técnica y el manual de usuario se presentarán en formato markdown. La documentación debe permitir que otro ingeniero entienda la parte técnica del proyecto para poder modificarlo, así como su puesta en marcha y la realización de pruebas.
 Especificaciones del Servidor web
