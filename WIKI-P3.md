@@ -300,3 +300,57 @@ body {
         </form>
     </div>
     <audio id="message-sound" src="message.mp3" preload="auto
+
+```html
+"></audio>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="chat.js"></script>
+</body>
+</html>
+```
+
+## Manual de Usuario
+
+### Requisitos previos
+- **Navegador web**: Se recomienda utilizar la última versión de Chrome, Firefox, Safari o Edge.
+- **Conexión a Internet**: Para la comunicación en tiempo real con el servidor.
+
+### Instrucciones de Uso
+
+1. **Acceso al Chat**
+   - Abre el archivo `index.html` en tu navegador web.
+   - Ingresa un nombre de usuario en el campo proporcionado y presiona Enter.
+   - Escribe tu mensaje en el campo "Escribe un mensaje..." y presiona Enter o haz clic en "Enviar".
+
+2. **Enviar Mensajes**
+   - Escribe tu mensaje en el campo de texto y presiona Enter o haz clic en el botón "Enviar".
+   - El mensaje será enviado y aparecerá en el área de mensajes.
+
+3. **Mensajes Privados**
+   - Para enviar un mensaje privado, utiliza el comando `/msg <nombre_de_usuario> <mensaje>`.
+   - Solo el usuario destinatario podrá ver el mensaje privado.
+
+4. **Comandos Disponibles**
+   - `/help`: Muestra la lista de comandos disponibles.
+   - `/list`: Muestra el número de usuarios conectados.
+   - `/hello`: Envía un saludo amistoso.
+   - `/date`: Muestra la fecha y hora actuales.
+   - `/msg <nombre_de_usuario> <mensaje>`: Envía un mensaje privado al usuario especificado.
+
+5. **Usuarios Conectados**
+   - En la parte izquierda, se muestra la lista de usuarios conectados en tiempo real.
+
+6. **Indicador de Escritura**
+   - Cuando un usuario está escribiendo un mensaje, aparecerá un indicador justo encima del área de mensajes.
+
+7. **Sonido de Mensaje**
+   - Cada vez que recibes un nuevo mensaje, se reproduce un sonido de notificación.
+
+## Autor
+Este proyecto fue desarrollado por [Nombre del Autor].
+
+## Licencia
+Este proyecto está bajo la licencia [Tipo de Licencia]. Consulta el archivo LICENSE para más detalles.
+```
+
+Este documento incluye la documentación técnica completa del proyecto de chat web, así como un manual de usuario detallado para guiar a los usuarios en el uso de la aplicación.
