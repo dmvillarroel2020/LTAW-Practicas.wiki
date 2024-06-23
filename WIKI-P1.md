@@ -7,19 +7,11 @@
 * Intento de funcionamiento de Inicio de sesión fallido. 
 * Estilo inicial con micss.css.
 
-Índice
+**# Índice**
 
-    [Especificaciones](https://github.com/dmvillarroel2020/LTAW-Practicas/wiki/WIKI-P1/#especificaciones)
-    [Manual de usuario](https://github.com/dmvillarroel2020/LTAW-Practicas/wiki/WIKI-P1/_edit#manual-de-usuario)
-    [Documentación técnica](https://github.com/dmvillarroel2020/LTAW-Practicas/wiki/WIKI-P1/_edit#documentaci%C3%B3n-t%C3%A9cnica)
-        [Servidor web](https://github.com/dmvillarroel2020/LTAW-Practicas/wiki/WIKI-P1/_edit#servidor-web)
-        [Front-end](https://github.com/dmvillarroel2020/LTAW-Practicas/wiki/WIKI-P1/_edit#front-end)
-        [Mejoras realizadas](https://github.com/dmvillarroel2020/LTAW-Practicas/wiki/WIKI-P1/_edit#mejoras-realizadas)
-    [Autor](https://github.com/dmvillarroel2020/LTAW-Practicas/wiki/WIKI-P1/_edit#autor)
-    [Licencia](https://github.com/dmvillarroel2020/LTAW-Practicas/wiki/WIKI-P1/_edit#licencia)
-    [Enlaces](https://github.com/dmvillarroel2020/LTAW-Practicas/wiki/WIKI-P1/_edit#enlaces)
 
-Especificaciones
+
+**## Especificaciones**
 
 Crear una aplicación web que funcione como una tienda online. Deberás implementar tanto el servidor web (back-end) como la presentación al usuario (front-end). La documentación técnica y el manual de usuario se presentarán en formato markdown. La documentación debe permitir que otro ingeniero entienda la parte técnica del proyecto para poder modificarlo, así como su puesta en marcha y la realización de pruebas.
 Especificaciones del Servidor web
