@@ -347,10 +347,7 @@ body {
    - Cada vez que recibes un nuevo mensaje, se reproduce un sonido de notificación.
 
 ## Autor
-Este proyecto fue desarrollado por [Nombre del Autor].
+Este proyecto fue desarrollado por Diego Villarroel.
 
-## Licencia
-Este proyecto está bajo la licencia [Tipo de Licencia]. Consulta el archivo LICENSE para más detalles.
-```
 
 Este documento incluye la documentación técnica completa del proyecto de chat web, así como un manual de usuario detallado para guiar a los usuarios en el uso de la aplicación.
