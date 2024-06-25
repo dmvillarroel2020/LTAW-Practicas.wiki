@@ -438,6 +438,8 @@ nav ul li a {
 2. Ingresa tu nombre de usuario y envía el formulario.
 3. Si el inicio de sesión es exitoso, serás redirigido a la página principal (`index.html`).
 
+**Puedes iniciar sesion con 'moderador'. O bien con 'diegomv'.**
+
 ### Gestión del Carrito
 1. Navega a las páginas de productos (`prod1.html`, `prod2.html`, `prod3.html`) y añade productos al carrito.
 2. Navega a la página del carrito (`carrito.html`) para ver los productos añadidos.
