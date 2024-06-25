@@ -7,8 +7,6 @@
 * Intento de funcionamiento de Inicio de sesión fallido. 
 * Estilo inicial con micss.css.
 
-Perfecto, te proporcionaré un archivo markdown específico para tu proyecto de tienda online que se ejecuta en el puerto 7070 utilizando Node.js. Este archivo incluirá especificaciones detalladas, un manual de usuario y documentación técnica.
-
 ### Práctica 1: Tienda Online con Node.js
 
 ## Índice
